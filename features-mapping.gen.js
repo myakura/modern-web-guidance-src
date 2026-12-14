@@ -188,7 +188,12 @@ window.__featuresMapping = {
   "rating": [
     "meter",
     "input-range",
-    "tmp-customizable-select-listbox"
+    "attr",
+    "masks",
+    "nesting",
+    "light-dark",
+    "round-mod-rem",
+    "dir-pseudo"
   ],
   "required-field-feedback": [
     "user-pseudos"
@@ -1157,8 +1162,8 @@ window.__featuresMapping = {
     "corner-shape",
     "border-radius",
     "shapes-polygon-round",
-    "clip-path",
-    "shape-function"
+    "shape-function",
+    "random-function"
   ],
   "equal-width-text-lines": [
     "text-fit",
